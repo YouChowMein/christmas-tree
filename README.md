@@ -1,10 +1,10 @@
-﻿# 献给clq的圣诞树
+﻿# 圣诞树
 
 一棵可以用手机旋转、缩放、点亮的 3D 圣诞树。纯静态页面，不需要后端。
 
 ## 线上地址
 
-<https://1sdwa.github.io/xd-christmas-tree/>
+<https://youchowmein.github.io/christmas-tree//>
 
 直接用手机打开即可，第一次进入会先播放拆礼物开场，之后会自动跳过。
 
